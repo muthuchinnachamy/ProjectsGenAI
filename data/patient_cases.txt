@@ -1,0 +1,7 @@
+Case 1: 65-year-old male with Type 2 Diabetes and hypertension.
+Prescribed Metformin and Ibuprofen.
+Developed mild kidney dysfunction.
+
+Case 2: 45-year-old female diabetic patient.
+Prescribed Metformin only.
+No kidney complications observed.

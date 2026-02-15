@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+rank-bm25
+networkx
+pyvis
+python-dotenv
+openai
+cd
